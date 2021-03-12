@@ -1,0 +1,26 @@
+.wm-list-result{
+	height: 175px + 2 * $padding;
+	border: $border;
+	border-radius: $radius;
+	margin-top: $margin;
+	padding: $padding 0;
+	overflow-y: auto;
+	outline: none;
+	> li{
+		height: 25px;
+		line-height: 25px;
+		text-align: center;
+		cursor: pointer;
+		color: $color;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+
+		&.active,
+		&:hover{
+			//background: $background_active;
+			background: $background_list_active;
+			color: $activeColor;
+		}
+	}
+}

@@ -1,0 +1,62 @@
+/*树*/
+.wm-tree{
+    position: relative;
+    font-size: $fontSize_m;
+    .wm-tree-node {
+        outline: 0;
+        white-space: nowrap;
+    }
+    .wm-tree-node__content{
+        height: 26px;
+        line-height: 26px;
+        white-space: nowrap;
+        position: relative;
+        cursor: pointer;
+        &:hover{
+            background: $background_active;
+        }
+        .tree-slot{
+            position: absolute;
+            //display: inline-block;
+            top: 0;
+            right: 0;
+            //float: right;
+            opacity: .7;
+            //max-width: 60px;
+            overflow: hidden;
+            color: #f00;//$activeColor;
+            .wm-icon{
+                color: #f00;//$activeColor;
+            }
+        }
+        .tree-slot-block{
+            float: right;
+            padding: 6px;
+            border-radius: 50%;
+            margin-top: 7px;
+        }
+    }
+    .wm-tree-node__expand-icon{
+        color: transparent;
+        display: inline-block;
+        cursor: default;
+        font-size: $fontSize_s;
+        transform: rotate(0);
+        transition: transform $wmTreeTransition_t ease-in-out;
+    }
+    .wm-tree-node__expand-icon.is-parent{
+        color: $color_m;
+        cursor: pointer;
+    }
+    .is-expanded > .wm-tree-node__content > .wm-tree-node__expand-icon {
+        transform: rotate(90deg);
+    }
+    .wm-tree-node__children {
+        overflow: hidden;
+        /* height: 0; */
+        display: none;
+    }
+    /* .is-expanded > .wm-tree-node__children{
+        height: auto;
+    } */
+}

@@ -1,0 +1,79 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "31731475",
+      "name": "添加线",
+      "font_class": "tianjiaxian",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "31731476",
+      "name": "删除线",
+      "font_class": "shanchuxian",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "32115435",
+      "name": "裁剪",
+      "font_class": "caijian",
+      "unicode": "e678",
+      "unicode_decimal": 59000
+    },
+    {
+      "icon_id": "31851489",
+      "name": "恢复",
+      "font_class": "huifu",
+      "unicode": "e653",
+      "unicode_decimal": 58963
+    },
+    {
+      "icon_id": "32115436",
+      "name": "变形位移",
+      "font_class": "bianxingweiyi",
+      "unicode": "e6af",
+      "unicode_decimal": 59055
+    },
+    {
+      "icon_id": "31851490",
+      "name": "撤销",
+      "font_class": "undo",
+      "unicode": "e607",
+      "unicode_decimal": 58887
+    },
+    {
+      "icon_id": "32131479",
+      "name": "添加雨量站",
+      "font_class": "tianjiayuliangzhan",
+      "unicode": "e609",
+      "unicode_decimal": 58889
+    },
+    {
+      "icon_id": "32132007",
+      "name": "偏移",
+      "font_class": "pianyi",
+      "unicode": "e60a",
+      "unicode_decimal": 58890
+    },
+    {
+      "icon_id": "6502659",
+      "name": "添加标记",
+      "font_class": "tianjiabiaoji",
+      "unicode": "e779",
+      "unicode_decimal": 59257
+    },
+    {
+      "icon_id": "15005963",
+      "name": "添加标记",
+      "font_class": "tianjiabiaoji1",
+      "unicode": "e65a",
+      "unicode_decimal": 58970
+    }
+  ]
+}

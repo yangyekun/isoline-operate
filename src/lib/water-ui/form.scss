@@ -1,0 +1,308 @@
+/* form */
+/*checkbox  radio */
+/*
+ <label class='wm-radio'><input type="radio" value="false"><span>实时</span></label>
+*/
+/* .wm-checkbox,
+.wm-radio{
+	line-height: 1;
+    height: 1em;
+} */
+.wm-checkbox input[type="checkbox"],
+.wm-radio input[type="radio"],
+.wm-checkbox input[type="radio"],
+.wm-radio input[type="checkbox"] {
+	display: none;
+}
+/* .wm-checkbox:after,
+.wm-radio:after{
+	content: '';
+	display: inline-block;
+	vertical-align: top;
+	height: 100%;
+} */
+.wm-checkbox, .wm-radio{
+	cursor: pointer;
+	span{
+		line-height: 1;
+		height: 1em;
+		position: relative;
+		display: inline-block;
+		color:$color;
+		transition: color $wmFormTransition_t ease-in-out;
+		&::before{
+			content: "";
+			display: inline-block;
+			width: 1em; height: 1em;
+			border-radius: .2em;
+			vertical-align: top;
+			margin-right: $margin;
+			border: 1px solid $color;
+			box-sizing: border-box;
+			transition: border-color $wmFormTransition_t ease-in-out, 
+						background-color $wmFormTransition_t ease-in-out;
+		}
+	}
+}
+.wm-radio span::before{
+	border-radius: 50%;
+}
+.wm-checkbox input[type="checkbox"]:not(:disabled):hover + span::before,
+.wm-radio input[type="radio"]:not(:disabled):hover + span::before,
+.wm-checkbox input[type="radio"]:not(:disabled):hover + span::before,
+.wm-radio input[type="checkbox"]:not(:disabled):hover + span::before{
+	border-color: $activeColor;
+}
+.wm-checkbox span::after{
+	content: "";
+	box-sizing: border-box;
+	display: inline-block;
+	width: .4em;
+	height: .7em;
+	border: 2px solid $activeColor;
+	border-top: 0;
+	border-left: 0;
+	position: absolute;
+	left: .3em;
+	top: 45%;
+	transform: translateY(-50%) rotate(45deg) scale(0);
+	transition: all $wmFormTransition_t ease-in-out;
+}
+.wm-radio span::after{
+	content: "";
+	box-sizing: border-box;
+	display: inline-block;
+	width: .5em; height: .5em;
+	background-color: $activeColor;
+	border-radius: 50%;
+	position: absolute;
+	left: .25em;
+    top: 50%;
+	transform: translateY(-50%) scale(0);
+	transition: transform $wmFormTransition_t ease-in-out;
+}
+.wm-checkbox input[type="checkbox"]:checked + span::before,
+.wm-radio input[type="radio"]:checked + span::before,
+.wm-checkbox input[type="radio"]:checked + span::before,
+.wm-radio input[type="checkbox"]:checked + span::before{
+	border-color: $activeColor;
+}
+.wm-checkbox input[type="checkbox"]:checked + span,
+.wm-radio input[type="radio"]:checked + span,
+.wm-checkbox input[type="radio"]:checked + span,
+.wm-radio input[type="checkbox"]:checked + span,
+.wm-checkbox:hover span,
+.wm-radio:hover span{
+	color: $activeColor;
+}
+.wm-checkbox input[type="checkbox"][disabled] + span,
+.wm-radio input[type="radio"][disabled] + span,
+.wm-checkbox input[type="checkbox"][disabled]:checked + span,
+.wm-radio input[type="radio"][disabled]:checked + span,
+.wm-checkbox input[type="radio"][disabled] + span,
+.wm-radio input[type="checkbox"][disabled] + span,
+.wm-checkbox input[type="radio"][disabled]:checked + span,
+.wm-radio input[type="checkbox"][disabled]:checked + span{
+	color: $color_s;
+	cursor: not-allowed;
+	&::after,
+	&::before{
+		border-color: $color_s;
+	}
+	&::before{
+		background: $color_disabled_bg;
+	}
+}
+.wm-checkbox input[type="checkbox"]:checked + span::after,
+.wm-checkbox input[type="radio"]:checked + span::after{
+	transform: translateY(-50%) rotate(45deg) scale(1);
+	transition: all $wmFormTransition_t ease-in-out;
+}
+.wm-radio input[type="radio"]:checked + span::after,
+.wm-radio input[type="checkbox"]:checked + span::after{
+	transform: translateY(-50%) scale(1);
+	transition: transform $wmFormTransition_t ease-in-out;
+}
+.wm-checkbox.is-indeterminate input[type="checkbox"] + span::after,
+.wm-checkbox.is-indeterminate input[type="radio"] + span::after{
+	width: .6em;
+	height: 0;
+	border: none;
+	border-bottom: 2px solid;
+	left: .2em;
+	top: 50%;
+	transform: translateY(-50%) rotate(0) scale(1);
+}
+
+
+
+/* input select */
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="file"],
+input[type="email"],
+textarea,
+select {
+	border: $border;
+	outline: none;
+	height: 2em;
+	line-height: 2em;
+	background: transparent;
+	padding: 0 $padding;
+	font-size: 1em;
+	vertical-align: top;
+	transition: all $transition_t;
+	color: $color;
+	border-radius: .3em;
+	&:focus,
+	&:hover{
+		border-color: $activeColor; 
+	}
+	&.disabled,
+	&[disabled]{
+		cursor: not-allowed;
+		opacity: .5;
+	}
+}
+/* placeholder样式设置，合并会失效 */
+::-webkit-input-placeholder{
+	color: $color;
+	opacity: .5;
+}
+:-moz-placeholder{
+	color: $color;
+	opacity: .5;
+}
+::-moz-placeholder{
+	color: $color;
+	opacity: .5;
+}
+:-ms-input-placeholder{
+	color: $color;
+	opacity: .5;
+}
+
+textarea{
+	line-height: 1.3em;
+}
+select{
+	//隐藏select的下拉图标
+	-webkit-appearance: none;   /* google */
+	-moz-appearance: none;  /* firefox */
+	appearance: none;       /* IE */
+	cursor: pointer;
+}
+select::-ms-expand{
+	display: none;
+}
+option{
+	-webkit-appearance: none;   /* google */
+	-moz-appearance: none;  /* firefox */
+	appearance: none;       /* IE */
+	cursor: pointer;
+	/* height: 30px;
+	line-height: 30px;
+	padding: $padding; */
+	background: $background;
+	color: $color;
+	/* &:hover{
+		background: $background_active;
+		color: $activeColor;
+	} */
+}
+
+
+
+/* 按钮 */
+.wm-button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"]{
+	display: inline-block;
+	line-height: 1;
+	white-space: nowrap;
+	cursor: pointer;
+	border: $border;
+	color: $color;
+	text-align: center;
+	outline: none;
+	margin: 0;
+	transition: all $transition_t;
+	-moz-user-select: none;
+	-webkit-user-select: none;
+	-ms-user-select: none;
+	padding: 12px 20px;
+	font-size: $fontSize_m;
+	border-radius: $radius;
+	background: transparent;
+	
+	&.medium{
+		padding: 10px 20px;
+		font-size: $fontSize_m;
+		border-radius: $radius - 1px;
+	}
+	&.small{
+		padding: 9px 15px;
+		font-size: $fontSize_s;
+		border-radius: $radius - 2px;
+	}
+	&.mini{
+		padding: 7px 15px;
+		//padding: 5px 7px;
+		font-size: $fontSize_s;
+		border-radius: $radius - 2px;
+	}
+	&.padd{ padding: $padding; }
+	&.padd-4{ padding: 4px; }
+	&.padd-5{ padding: 5px; }
+	&.padd-4-7{ padding: 4px 7px; }
+
+	&.round{
+		border-radius: 20px;
+		padding: 7px 10px;
+	}
+	&.active,
+	&:not([disabled]):not(.disabled):hover,
+	&:not([disabled]):not(.disabled):focus{
+		border-color: $activeColor;
+		color: $activeColor;
+		&.plain{
+			background: $plainBtnBgc;
+		}
+		> .wm-icon{
+			color: $activeColor;
+		}
+	}
+	&.wm-button--primary{
+		border-color: $activeColor;
+		background: $activeColor;
+		color: $background;
+		> .wm-icon{
+			color: $background;
+		}
+		&:not([disabled]):not(.disabled):hover{
+			border-color: $activeColor_hover;
+			background: $activeColor_hover;
+			color: $background;
+			> .wm-icon{
+				color: $background;
+			}
+		}
+		&.active,
+		&:not([disabled]):not(.disabled):focus{
+			border-color: $activeColor_focus;
+			background: $activeColor_focus;
+			color: $background;
+			> .wm-icon{
+				color: $background;
+			}
+		}
+	}
+
+	&.disabled,
+	&[disabled]{
+		cursor: not-allowed;
+		opacity: .5;
+	}
+}

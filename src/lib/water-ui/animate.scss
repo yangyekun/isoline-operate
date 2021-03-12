@@ -1,0 +1,42 @@
+
+.wm-super-scale {
+    transform: scale(2);
+    opacity: 0;
+}
+.wm-scale {
+    transform: scale(0);
+    opacity: 0;
+}
+.wm-super-scale, 
+.wm-scale{
+    &.a-show{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.wm-left-slide{
+    transform: translateX(-40%);
+    opacity: 0;
+}
+.wm-right-slide{
+    transform: translateX(40%);
+    opacity: 0;
+}
+.wm-top-slide{
+    transform: translateY(-40%);
+    opacity: 0;
+}
+.wm-bottom-slide{
+    transform: translateY(40%);
+    opacity: 0;
+}
+.wm-left-slide,
+.wm-right-slide,
+.wm-top-slide,
+.wm-bottom-slide{
+    &.a-show{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

@@ -1,0 +1,98 @@
+
+@import "~@/lib/water-ui/variable";
+
+@import "~@/lib/water-ui/ol";
+@import "~@/lib/water-ui/form";
+/* @import "~@/lib/water-ui/animate";
+@import "~@/lib/water-ui/msg";
+@import "~@/lib/water-ui/laydate";
+@import "~@/lib/water-ui/list";
+@import "~@/lib/water-ui/tree";
+@import "~@/lib/water-ui/panel-card";
+@import "~@/lib/water-ui/collapse";
+@import '~@/lib/water-ui/select'; */
+
+body {
+	font: $fontSize_m "microsoft yahei", Arial, "宋体",Helvetica, sans-serif,"SimHei";
+	//font-size: $fontSize_s ;
+	//font-family: Segoe UI, Lucida Sans Unicode, Verdana,微软雅黑;
+	//font-family: "微软雅黑" , "宋体" , Arial, sans-serif, Verdana, Tahoma;
+	/*! autoprefixer: off */
+  user-select: none;
+	-moz-user-select: none;
+	-webkit-user-select: none;
+  -ms-user-select: none;
+	/* autoprefixer: on */
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+}
+
+#map{
+	position: relative;
+	overflow: hidden;
+	flex: 1;
+	.product-list,.layer-control{
+		width: 300px;
+		position: absolute;
+		left: 0;
+		z-index: 2;
+		background: $background;
+		box-shadow: $boxShadow;
+		border-radius: $radius;
+		border: $border_s;
+		overflow: hidden;
+		min-height: 180px;
+		display: flex;
+    flex-direction: column;
+		.title{
+			background: $background4;
+			height: 40px;
+			line-height: 40px;
+			font-size: 18px;
+			padding: 0 2 * $padding;
+			.wm-icon{
+				font-size: 20px;
+				vertical-align: middle;
+				margin-right: 5px;
+			}
+		}
+		.content{
+			flex: 1;
+			overflow-y: auto;
+			padding: 2 * $padding;
+		}
+	}
+	.product-list{
+		top: 5px;
+		min-height: 340px;
+		max-height: calc(100% - 310px);
+	}
+	.layer-control{
+		bottom: 30px;
+		min-height: 270px;
+		max-height: 270px;
+	}
+}
+
+/* 版权所有 */
+.ContactUs{
+	position: absolute;
+	/* left: 50%;
+	transform: translateX(-50%); */
+	right: 200px;
+	color: $color;
+	left: 350px;
+	text-align: center;
+	a{
+		color: $color;
+		&:hover{
+			//color: $activeColor;
+			//color: $color;
+			text-decoration: underline;
+		}
+	}
+}
+#cnzz_stat_icon_1256699968 img{
+	margin-bottom: -5px;
+}

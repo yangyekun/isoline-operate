@@ -1,0 +1,42 @@
+@charset "utf-8";
+
+$background : rgba(255,255,255,1);
+$background2 : #aed8f8;
+$background3 : #efefef;
+$background4 : #eee;
+//$background_active : rgba(0,0,0,.6);
+$background_active : #efefef;
+$background_list_active : #fff;
+
+$overlaycontainerBGC : rgba(255,255,255,1);
+
+//$borderColor : #1883D7;
+$borderColor : #333;
+$border : 1px solid $borderColor;
+$border_s : 1px solid #ddd;
+
+//$boxShadow: 0 0 8px rgba(128,128,128,1);
+$boxShadow: 0 2px 12px 0 rgba(0,0,0,.1);
+//$boxShadow: 0px 0px 8px rgba(26, 26, 26, .6);
+
+$color : #333; //颜色
+$color_m : #666; 
+$color_s : #999; 
+$color_disabled_bg : #bbb; 
+$activeColor : #409eff; //激活或悬停时的颜色
+$activeColor_focus : #3a8ee6; //按下的样式
+$activeColor_hover : #66b1ff; //悬停的样式
+$plainBtnBgc : #ECF5FF; //开启plain样式后被激活的按钮背景色
+
+$padding: 5px;
+$margin: 5px;
+$radius: 5px;
+
+$transition_t : .4s; //样式动画时长
+$wmTreeTransition_t: .3s; //树动画时长
+$wmFormTransition_t : .2s; //表单样式动画时长
+
+//字体大小
+$fontSize_s : 12px;
+$fontSize_m : 14px;
+$fontSize_b : 16px;

@@ -1,0 +1,53 @@
+/* 面板,卡片 统一样式 */
+.wm-panel,
+.wm-card{
+	position: absolute;
+	color: $color;
+	background: $background;
+	border: $border_s;
+	//box-shadow: $boxShadow;
+	border-radius: $radius;
+	overflow: hidden;
+	transition: all $transition_t;
+	&:hover{
+		box-shadow: $boxShadow;
+	}
+}
+
+.wm-card,
+.wm-panel-title{
+	padding: $padding;
+}
+.wm-panel-title{
+	//background: $background_active;
+	background: $activeColor;
+	line-height: 1.5em;
+	font-size: $fontSize_m;
+	/* color: $activeColor; */
+	color: $background;
+	.wm-icon{
+		margin-right: $margin;
+		color: $background;
+		/* color: $activeColor; */
+	}
+	.wm-panel-close{
+		cursor: pointer;
+		font-size: $fontSize_s;
+		transition: transform $transition_t;
+		&:hover{
+			//color: $activeColor;
+			transform: rotate(90deg);
+		}
+	}
+}
+.wm-panel-content,
+.wm-panel-footer{
+	padding: $padding;
+	border-top: $border_s;
+	&:empty {
+		border-top: none; 
+	}
+}
+.wm-panel-footer{
+	text-align: right;
+}

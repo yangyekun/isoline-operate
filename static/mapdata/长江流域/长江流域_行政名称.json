@@ -1,0 +1,13 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Point","coordinates":[104.0355422056444,30.714190182961747]},"properties":{"name":"成都","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[106.10836775522324,29.06268115601]},"properties":{"name":"重庆","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[106.66810391439152,26.45732250889212]},"properties":{"name":"贵阳","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[102.72680670299482,24.969396576551954]},"properties":{"name":"昆明","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[112.94796088008108,28.169925185747225]},"properties":{"name":"长沙","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[115.8937474112084,28.652371407557794]},"properties":{"name":"南昌","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[120.18307844927038,30.330591167171484]},"properties":{"name":"杭州","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[121.44973930995481,31.253367955613115]},"properties":{"name":"上海","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[114.8573532633713,30.555196657400018]},"properties":{"name":"武汉","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[117.26233530942194,31.83836090825095]},"properties":{"name":"合肥","id":0}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[118.80572571288447,32.08502937748204]},"properties":{"name":"南京","id":0}}
+]}

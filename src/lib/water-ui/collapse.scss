@@ -1,0 +1,50 @@
+/*折叠面板*/
+.wm-collapse{
+    padding: 0;
+    overflow: hidden;
+}
+.wm-collapse-item__header {
+    cursor: pointer;
+    font-size: $fontSize_m;
+    height: 36px;
+    line-height: 36px;
+    background: $background;
+    border-bottom: $border;
+    /* color: $activeColor; */
+    padding: 0 $padding;
+    white-space: nowrap;
+    overflow: hidden;
+    .wm-icon{
+        //font-size: $fontSize_m;
+        /* &.rt{
+            margin-left: $margin;
+            font-size: $fontSize_s;
+        }
+        transform: rotate(0);
+        transition: transform $wmTreeTransition_t ease-in-out; */
+        &.icon-you{
+            margin-left: $margin;
+            font-size: $fontSize_s;
+            transform: rotate(0);
+            transition: transform $wmTreeTransition_t ease-in-out;
+        }
+    }
+}
+.wm-collapse-item__content{
+    display: none;
+    padding: $padding;
+}
+.wm-collapse-item.is-active{
+    .wm-collapse-item__header {
+        .icon-you{
+            transform: rotate(90deg);
+        }
+        .wm-icon{
+            color: $activeColor;
+        }
+        color: $activeColor;
+    }
+}
+.wm-collapse-item + .wm-collapse-item{
+    border-top: $border;
+}

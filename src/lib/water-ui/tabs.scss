@@ -1,0 +1,42 @@
+/* wm-tabs Tabs 标签页 */
+/* .wm-tabs{
+	border: 1px solid $color_s;
+} */
+.wm-tabs-header{
+	width: 100%;
+	overflow-x: auto;
+	white-space: nowrap;
+	line-height: 38px;
+	height: 40px;
+	display: flex;
+
+	.wm-tabs-item{
+		padding: 0 $padding;
+		text-align: center;
+		cursor: pointer;
+		border-bottom: 2px solid transparent;
+		//border-bottom: 1px solid $color_s;
+		/* &+.wm-tabs-item{
+			border-left: 1px solid $color_s;
+		} */
+	
+		&.active{
+			color: $activeColor;
+			border-color: $activeColor; 
+			//border-bottom-color: transparent;
+			//background: $background_list_active;
+		}
+		&:hover{
+			color: $activeColor;
+		}
+	}
+}
+.wm-tabs-content{
+	padding: $padding;
+	.wm-tabs-item{
+		display: none;
+		&.active{
+			display: block;
+		}
+	}
+}

@@ -1,0 +1,30 @@
+/* waterMap工具 */
+/* .wm-widget{
+	position: absolute;
+	top: 0;
+	left: 0;
+} */
+.wm-widget-item{
+	margin-left: $margin;
+	margin-top: $margin;
+	width: 34px;
+	height: 34px;
+	line-height: 34px;
+	text-align: center;
+	border-radius: 17px;
+	background: $background;
+	border: $border;
+	cursor: pointer;
+	transition: all $transition_t;
+}
+.wm-widget-item > .wm-icon{
+	font-size: 20px;
+	transition: color $transition_t;
+}
+.wm-widget-item:hover{
+	background: $background_active;
+	box-shadow: $boxShadow;
+}
+.wm-widget-item:hover > .wm-icon{
+	color:$activeColor;
+}

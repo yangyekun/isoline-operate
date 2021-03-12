@@ -1,0 +1,69 @@
+/* laydate */
+$activeColor: #409eff;
+$disableColor: #c0c4cc;
+
+
+body{
+	.layui-laydate{
+		font-family: Helvetica Neue,Helvetica,PingFang SC,Hiragino Sans GB,Microsoft YaHei,SimSun,sans-serif;
+	}
+	.layui-laydate, .layui-laydate-hint {
+			//border: $border;
+			box-shadow: $boxShadow;
+			background-color: $background;
+			color: $color;
+	}
+	.layui-laydate-header i{
+		color: $color_s;
+		font-size: 12px;
+	}
+	.layui-laydate-header i:hover, 
+	.layui-laydate-header span:hover{
+		color: $activeColor;
+	}
+	
+	.layui-laydate-list{
+		background-color: $background_active;
+	}
+	.layui-laydate .layui-this{
+		//color: $activeColor !important;
+		//background-color: $plainBtnBgc !important;
+		//border: 1px solid $activeColor;
+		color: #fff;
+		background: $activeColor !important;
+	}
+	
+	.layui-laydate-content td:hover, 
+	.layui-laydate-list li:hover{
+		color: $activeColor;
+		background-color: transparent;
+	}
+	
+	.layui-laydate-content .laydate-day-next, 
+	.layui-laydate-content .laydate-day-prev{
+		color: $disableColor;
+	}
+	.layui-laydate-content td.laydate-selected{
+		background-color: #f2f6fc;
+	}
+	.laydate-selected:hover {
+		background-color: #f2f6fc!important;
+	}
+	
+	.laydate-footer-btns span{
+		/* border: $border;
+		background-color: $background; */
+		color: $color;
+		background-color: $plainBtnBgc;
+		border: 1px solid $activeColor;
+	}
+	.layui-laydate-footer span:hover{
+		color: $activeColor;
+	}
+	
+	.layui-laydate-content td, 
+	.layui-laydate-content th{
+		color: $color;
+		line-height: 26px;
+	}
+}

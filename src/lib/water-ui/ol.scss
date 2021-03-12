@@ -1,0 +1,44 @@
+/* ol插件样式修改 */
+.ol-overlaycontainer-stopevent{
+	position: absolute;
+	bottom: 0;
+	height: 26px;
+	line-height: 26px;
+	width: 100%;
+	background: $overlaycontainerBGC;
+}
+.ol-scale-line{
+	background: none;
+	height: 16px;
+	line-height: 14px;
+	.ol-scale-line-inner{
+		color: $color;
+		border-color: $color;
+	}
+}
+.ol-mouse-position {
+	color: $color;
+	height: 100%;
+	bottom: 0;
+	font-weight:normal;
+}
+.ol-attribution.ol-logo-only{
+	height:auto;
+	line-height: inherit;
+	right: 0;
+	bottom: 2px;
+}
+.ol-attribution li a{
+	color: $color;
+	margin: 0 $margin;
+}
+.ol-attribution li a:hover{
+	color: #f00;
+}
+.ol-attribution li{
+	background: none;
+	padding: $padding;
+}
+.ol-attribution li img{
+	height: 14px;
+}
