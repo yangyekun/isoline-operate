@@ -1,9 +1,9 @@
 {
   "name": "isoline-operate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
-  "main": "src/index.js",
-  "module": "src/index.js",
+  "main": "dist/isoline-operate.es.js",
+  "module": "dist/isoline-operate.es.min.js",
   "browser": "dist/isoline-operate.min.js",
   "author": {
     "name": "hfhan",
