@@ -11,7 +11,7 @@
 
 使用 [npm](https://www.npmjs.com/package/isoline-operate)：
 ```
-$ npm install isoline-operate
+$ npm install isoline-operate --registry http://192.168.11.171:9000
 ```
 
 使用 [bower](https://bower.io/search/?q=isoline-operate)：

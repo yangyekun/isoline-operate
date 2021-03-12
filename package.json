@@ -5,8 +5,11 @@
   "main": "src/index.js",
   "module": "src/index.js",
   "browser": "dist/isoline-operate.min.js",
-  "author": "hfhan",
-  "private": true,
+  "author": {
+    "name": "hfhan",
+    "email": "872914334@qq.com"
+  },
+  "private": false,
   "scripts": {
     "dev": "webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
     "start": "npm run dev",
@@ -14,6 +17,10 @@
     "build": "node build/build2.js & node build/build-m/build.js",
     "build1": "node build/build-m/build.js",
     "build2": "rollup -c"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://60.174.203.118:7799/hanfei/isoline-operate"
   },
   "dependencies": {
     "babel-polyfill": "^6.26.0"
