@@ -16,6 +16,9 @@ import { getIsoline, getMakePoint } from './core/util/simplify'
 
 export default class IsolineOperate {
 	constructor (opt){
+		if(!(opt.map instanceof ol.Map)){
+			throw new Error('map参数错误：必须是一个ol.Map的实例!')
+		}
 		let _option = getOption()
 		//Object.assign(_option, opt)
 		merge(_option, opt)
