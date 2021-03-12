@@ -493,7 +493,7 @@ function addEvent(map, context){
     }else {
       let html = '', h = 6;
       if (~[_option.lineKey, _option.pointKey, _option.makeKey].indexOf(type)){
-        if((type == _option.lineKey) && !!interaction.activeLine && (interaction.clickType == 'dblclick')){
+        if((type == _option.lineKey) && (interaction.activeLine === feature) && (interaction.clickType == 'dblclick')){
           let c = map.getCoordinateFromPixel([event.offsetX, event.offsetY])
           html += '<li type="addpoint" coordinate="'+c+'">添加控制点</li>'
           h += 26
@@ -596,7 +596,7 @@ function addEvent2(context){
           interaction.activeLine = null
         }
       }else if(l = interaction.activePoint){ //是标记
-        delmake(l)
+        delmake(l, context.mapLayer, interaction)
         interaction.activePoint = null
         interaction.iSelect.getFeatures().clear()
         //interaction.unselectOffset(olMap)
@@ -672,7 +672,7 @@ function delline(l, context){
   context.interaction.callback && context.interaction.callback()
 }
 
-function delmake(rain){
+function delmake(rain, mapLayer, interaction){
   mapLayer.makePointLayer && mapLayer.makePointLayer.getSource().removeFeature(rain);
   interaction.callback && interaction.callback()
 }
