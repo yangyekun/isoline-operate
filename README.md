@@ -26,6 +26,14 @@ $ npm install isoline-operate --registry http://192.168.11.171:9000
 ### 用法
 
 isoline-operate用法简单，采用面向对象的方式，对外导出了一个类，只需要在项目中对该类进行实例化即可。
+```
+import IsolineOperate from 'isoline-operate'
+
+let isolineOperate = new IsolineOperate({
+	//地图实例，必须项
+	map: olMap
+})
+```
 
 对该类的实例化需要传递一些参数，所有参数及参数数值如下所示，如果你的配置和下面给出的数值一样，则可以忽略该参数(map除外，这是必须要传递进来的)
 ```

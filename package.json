@@ -1,6 +1,6 @@
 {
   "name": "isoline-operate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "",
   "main": "dist/isoline-operate.es.js",
   "module": "dist/isoline-operate.es.min.js",
