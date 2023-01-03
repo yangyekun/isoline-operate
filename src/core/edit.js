@@ -396,6 +396,8 @@ function addEvent(map, context){
 
   let clickTime, clickCount = 0;
   eventbus.click.push(function(feature, type, e){
+    type == 'DZX' && feature.get('errline') && feature.set('errline', false)
+
     if(type == _option.pointKey){
       _option.activeKZDIndex = feature.get('index');
       feature.changed()
