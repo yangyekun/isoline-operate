@@ -168,6 +168,7 @@ function getMData(fs, _option, getline){
 	return fs.map(function(f){
 		let geo = f.getGeometry()
 		let data = {
+			feature: f,
 			points: geo.getCoordinates(),
 			value: f.get('value'),
 			type: geo.getType(),

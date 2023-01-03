@@ -141,6 +141,7 @@ export default function getOption(){
       }),
       //等值线分割点
       splitLinePoint: new ol.style.Stroke({color: "blue", width: 1}),
+      errLineStroke: new ol.style.Stroke({ color: "#FF9800", width: 3 }),
   
       //等值线值的样式
       lineValue: {

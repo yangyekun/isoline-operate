@@ -39,9 +39,16 @@ function initLineLayer(_option, mapLayer, interaction){
       f.set('line', line)
 
       let isactive = interaction.activeLine === f && (interaction.AddLineState || interaction.clickType == 'singleclick')
+      let stroke = opt.styles.lineStyle
+      if(isactive){
+        stroke = opt.styles.activeLineStyle
+      }else if(f.get('errline')){
+        stroke = opt.styles.errLineStroke
+      }
+
       let styles = [//等值线
         new ol.style.Style({	
-          stroke: isactive ? _option.styles.activeLineStyle : _option.styles.lineStyle,
+          stroke: stroke,
           geometry: line
         })
       ]
